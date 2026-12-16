@@ -1,0 +1,9 @@
+# NetBeans Ant build & private settings
+/build/
+/dist/
+/nbproject/private/
+
+# OS & temporary files
+.DS_Store
+Thumbs.db
+*.log
